@@ -1,1 +1,1 @@
-# profile-galllary-assignmeny
+# profile-galllary-assignment
